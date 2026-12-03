@@ -1,7 +1,7 @@
 <h1 align="center">👋 Olá, eu sou João Furtado!</h1>
 
 <h3 align="center">
-  Software Developer | QA
+  Software Developer | Full Stack Development | Quality Assurance
 </h3>
 
 <p align="center">
